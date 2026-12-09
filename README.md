@@ -162,3 +162,7 @@ Releases are automatic: once CI passes on `main`, any `feat:` or `fix:` commits 
 ## License
 
 MIT
+
+---
+
+Made by [@dreamiurg](https://dreamiurg.net) in Seattle. If this saved you some time, you can [buy me a coffee](https://ko-fi.com/dreamiurg).
